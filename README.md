@@ -119,6 +119,20 @@ Or (on Mac/Linux):
 python3 main.py
 ```
 
+# Troubleshoot
+
+If the test.btl file isnt working, add the cube.cdm's code and paste it onto test.btl.
+then add at the last line:
+
+```bash
+DRAW
+```
+# Bonus
+you can add:
+```bash
+MOUSE
+```
+to make the cube follow the mouse.
 ---
 
 ## License
