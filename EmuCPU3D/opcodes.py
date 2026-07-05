@@ -1,22 +1,22 @@
 # CPU Instructions
 
-NOP   = 0x00
+NOP   = 0x00   # Unused
 HALT  = 0x01
 
-MOVI  = 0x10   # MOVI reg, immediate
-MOVR  = 0x11   # MOVR reg, reg
+MOVI  = 0x10   # MOVI reg, immediate, unused
+MOVR  = 0x11   # MOVR reg, reg, unused
 
 ADD   = 0x20
-SUB   = 0x21
+SUB   = 0x21  # might be unuseds
 MUL   = 0x22
 DIV   = 0x23
 
-JMP   = 0x30
-CMP   = 0x31
-JE    = 0x32
-JNE   = 0x33
+JMP   = 0x30    # Unused
+CMP   = 0x31    # Unused
+JE    = 0x32    # Unused
+JNE   = 0x33    # Unused
 
-# GPU (we'll implement these later)
+# GPU
 
 CLEAR  = 0x80
 VERTEX = 0x81
