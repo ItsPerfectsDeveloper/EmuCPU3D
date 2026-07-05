@@ -1,0 +1,37 @@
+# Example CPU Drawing Model (.cdm)
+
+# Vertices
+
+VERTEX -50 -50 -50
+VERTEX  50 -50 -50
+VERTEX  50  50 -50
+VERTEX -50  50 -50
+
+VERTEX -50 -50  50
+VERTEX  50 -50  50
+VERTEX  50  50  50
+VERTEX -50  50  50
+
+# Front
+TRI 4 5 6
+TRI 4 6 7
+
+# Back
+TRI 0 2 1
+TRI 0 3 2
+
+# Left
+TRI 0 4 7
+TRI 0 7 3
+
+# Right
+TRI 1 2 6
+TRI 1 6 5
+
+# Top
+TRI 3 7 6
+TRI 3 6 2
+
+# Bottom
+TRI 0 1 5
+TRI 0 5 4

@@ -1,0 +1,7 @@
+# Example load
+CLEAR
+COLOR 255 255 255
+
+LOADMODEL "cube.cdm"
+
+DRAW
