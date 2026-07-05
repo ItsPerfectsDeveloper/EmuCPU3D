@@ -1,3 +1,5 @@
+![Project Logo](https://github.com/user-attachments/assets/3c4ab10f-0865-408f-b0df-4a7134f4b107)
+
 # EmuCPU3D
 
 A custom CPU-powered 3D engine and virtual machine built in Python.
