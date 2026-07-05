@@ -87,10 +87,25 @@ DRAW
 Install dependencies:
 
 ```bash
-pip install pygame
+pip3 install pygame
+```
+Clone this repository using the Code button,
+
+cd to the location:
+```bash
+cd path/to/EmuCPU3D
 ```
 
-Run the engine:
+You would probably want to make a Virtual environment if your Python is above 3.9.
+```bash
+python3 -m .venv path/to/.venv
+```
+
+(Windows):
+```
+python -m .venv path/to/.venv
+```
+Run main.py:
 
 ```bash
 python main.py
